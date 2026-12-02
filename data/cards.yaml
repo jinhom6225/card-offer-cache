@@ -12,7 +12,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred
     annual_fee:
@@ -94,7 +94,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve
     annual_fee:
@@ -174,7 +174,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited
     annual_fee:
@@ -240,7 +240,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/cash-back-credit-cards/freedom/flex
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/cash-back-credit-cards/freedom/flex
     annual_fee:
@@ -312,7 +312,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/united/united-explorer
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/travel-credit-cards/united/united-explorer
     annual_fee:
@@ -394,7 +394,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/southwest/plus
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/travel-credit-cards/southwest/plus
     annual_fee:
@@ -466,7 +466,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless
     annual_fee:
@@ -536,7 +536,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier
     annual_fee:
@@ -606,7 +606,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card
     annual_fee:
@@ -679,7 +679,7 @@ cards:
     issuer: Chase
     segment: business
     official_url: https://creditcards.chase.com/business-credit-cards/ink/business-preferred
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/business-credit-cards/ink/business-preferred
     annual_fee:
@@ -733,7 +733,7 @@ cards:
     issuer: Chase
     segment: business
     official_url: https://creditcards.chase.com/business-credit-cards/ink/cash
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/business-credit-cards/ink/cash
     annual_fee:
@@ -789,7 +789,7 @@ cards:
     issuer: Chase
     segment: business
     official_url: https://creditcards.chase.com/business-credit-cards/ink/unlimited
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.chase.com/business-credit-cards/ink/unlimited
     annual_fee:
@@ -834,7 +834,7 @@ cards:
     issuer: American Express
     segment: personal
     official_url: https://www.americanexpress.com/us/credit-cards/card/platinum/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/card/platinum/
     annual_fee:
@@ -907,7 +907,7 @@ cards:
     issuer: American Express
     segment: personal
     official_url: https://www.americanexpress.com/us/credit-cards/card/gold-card/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/card/gold-card/
     annual_fee:
@@ -994,7 +994,7 @@ cards:
     issuer: American Express
     segment: personal
     official_url: https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/
     annual_fee:
@@ -1003,8 +1003,9 @@ cards:
     foreign_tx_fee_pct: 2.7
     bonus:
       current:
+        # 2026-12-02 Amex 페이지 확인: "Earn $300 Cash Back"($3,000·6개월은 그대로). 직전 $250.
         parts:
-          - value: 250
+          - value: 300
             unit: cash
         min_spend: 3000
         spend_months: 6
@@ -1017,6 +1018,10 @@ cards:
         parts:
           - value: 250
             unit: cash
+    elevated:
+      # 진호님 승인 2026-12-02: $300은 평소($250)보다 높음. 종료일 미공개.
+      start: 2026-12-02
+      end: null
     earn:
       - category_en: U.S. supermarkets (first $6,000 a year)
         category_ko: 미국 슈퍼마켓(연 첫 $6,000)
@@ -1067,7 +1072,7 @@ cards:
     issuer: American Express
     segment: personal
     official_url: https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/
     annual_fee:
@@ -1142,7 +1147,7 @@ cards:
     issuer: American Express
     segment: personal
     official_url: https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/
     annual_fee:
@@ -1227,7 +1232,7 @@ cards:
     issuer: American Express
     segment: business
     official_url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/65147/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/65147/
     annual_fee:
@@ -1300,7 +1305,7 @@ cards:
     issuer: American Express
     segment: business
     official_url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/
     annual_fee:
@@ -1366,7 +1371,7 @@ cards:
     issuer: Citi
     segment: personal
     official_url: https://www.citi.com/credit-cards/citi-strata-premier-credit-card
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.citi.com/credit-cards/citi-strata-premier-credit-card
     annual_fee:
@@ -1445,7 +1450,7 @@ cards:
     issuer: Citi
     segment: personal
     official_url: https://www.citi.com/credit-cards/citi-double-cash-credit-card
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.citi.com/credit-cards/citi-double-cash-credit-card
     annual_fee:
@@ -1458,7 +1463,8 @@ cards:
           - value: 200
             unit: cash
         # 2026-11-17 Citi 페이지 확인: 조건이 $1,500·6개월 → $500·3개월로 바뀜(금액 $200은 같음, 높음 표시 없음)
-        min_spend: 500
+        # 2026-12-02 Citi 페이지 확인: $500·3개월 → $750·3개월(금액 $200은 같음, 높음 표시 없음)
+        min_spend: 750
         spend_months: 3
         note_en: "Paid as ThankYou points that you can redeem for $200 cash back."
         note_ko: "ThankYou 포인트로 지급되며 $200 캐시백으로 바꿀 수 있음."
@@ -1509,7 +1515,7 @@ cards:
     issuer: Citi
     segment: personal
     official_url: https://www.citi.com/credit-cards/citi-strata-credit-card
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.citi.com/credit-cards/citi-strata-credit-card
     annual_fee:
@@ -1592,7 +1598,7 @@ cards:
     issuer: Citi
     segment: personal
     official_url: https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard
     annual_fee:
@@ -1601,16 +1607,21 @@ cards:
     foreign_tx_fee_pct: 0
     bonus:
       current:
+        # 2026-12-02 Citi 페이지 확인: 50,000마일($2,500·3개월) → 80,000마일($3,500·4개월). 연회비 $99·첫해 면제는 그대로.
         parts:
-          - value: 50000
+          - value: 80000
             unit: miles
-        min_spend: 2500
-        spend_months: 3
+        min_spend: 3500
+        spend_months: 4
       usual:
         # 진호님 승인 2026-11-10 (plan A4): 가장 자주 보인 평소 오퍼 60,000
         parts:
           - value: 60000
             unit: miles
+    elevated:
+      # 진호님 승인 2026-12-02: 80,000마일은 평소(60,000)보다 높음. 종료일 미공개.
+      start: 2026-12-02
+      end: null
     earn:
       - category_en: Eligible American Airlines purchases
         category_ko: American Airlines 대상 구매
@@ -1668,7 +1679,7 @@ cards:
     issuer: Capital One
     segment: personal
     official_url: https://www.capitalone.com/credit-cards/venture-x/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.capitalone.com/credit-cards/venture-x/
     annual_fee:
@@ -1743,7 +1754,7 @@ cards:
     issuer: Capital One
     segment: personal
     official_url: https://www.capitalone.com/credit-cards/venture/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.capitalone.com/credit-cards/venture/
     annual_fee:
@@ -1818,7 +1829,7 @@ cards:
     issuer: Capital One
     segment: personal
     official_url: https://www.capitalone.com/credit-cards/savor/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.capitalone.com/credit-cards/savor/
     annual_fee:
@@ -1898,7 +1909,7 @@ cards:
     issuer: Discover
     segment: personal
     official_url: https://www.discover.com/credit-cards/cash-back/it-card/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.discover.com/credit-cards/cash-back/it-card/
     annual_fee:
@@ -1976,7 +1987,7 @@ cards:
     issuer: Wells Fargo
     segment: personal
     official_url: https://creditcards.wellsfargo.com/active-cash-credit-card/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.wellsfargo.com/active-cash-credit-card/
       - https://www.wellsfargo.com/credit-cards/active-cash/terms/
@@ -2034,7 +2045,7 @@ cards:
     issuer: Wells Fargo
     segment: personal
     official_url: https://creditcards.wellsfargo.com/autograph-visa-credit-card/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://creditcards.wellsfargo.com/autograph-visa-credit-card/
       - https://www.wellsfargo.com/credit-cards/autograph-visa/terms/
@@ -2119,7 +2130,7 @@ cards:
     issuer: Bank of America
     segment: personal
     official_url: https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/
-    last_verified: 2026-11-23
+    last_verified: 2026-12-02
     sources:
       - https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/
       - https://www.bankofamerica.com/credit-cards/terms-and-conditions/?campaignid=4079485&productoffercode=UN&locale=en_US
