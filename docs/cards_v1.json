@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T12:43:31Z",
-  "data_updated_at": "2026-12-02T09:55:09Z",
+  "generated_at": "2026-12-03T19:08:10Z",
+  "data_updated_at": "2026-12-03T19:07:19Z",
   "cards": [
     {
       "id": "chase-sapphire-preferred",
@@ -565,7 +565,7 @@
       "issuer": "Chase",
       "segment": "personal",
       "official_url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-03",
       "annual_fee": {
         "amount": 99,
         "first_year_waived": false
@@ -581,10 +581,10 @@
           ],
           "min_spend": 1000,
           "spend_months": 3,
-          "note_en": "Limited-time offer, ends December 2, 2026.",
-          "note_ko": "기간 한정 오퍼, 2026-12-02 종료.",
-          "note_ja": "期間限定オファーで、2026年12月2日に終了します。",
-          "note_es": "Oferta por tiempo limitado; termina el 2 de diciembre de 2026."
+          "note_en": "Labeled a limited-time offer on the page.",
+          "note_ko": "페이지에 기간 한정 오퍼로 표시됨.",
+          "note_ja": "ページでは期間限定オファーと表示されています。",
+          "note_es": "La página la presenta como oferta por tiempo limitado."
         },
         "usual": {
           "parts": [
@@ -597,10 +597,10 @@
       },
       "offer": {
         "id": "chase-southwest-rapid-rewards-plus@2026-11-09",
-        "status": "ended",
+        "status": "active",
         "start": "2026-11-09",
-        "end": "2026-12-02",
-        "ended_auto": true
+        "end": null,
+        "ended_auto": false
       },
       "earn": [
         {
@@ -674,6 +674,16 @@
         {
           "date": "2026-12-03",
           "type": "ended",
+          "current_parts": [
+            {
+              "value": 80000,
+              "unit": "points"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "type": "elevated",
           "current_parts": [
             {
               "value": 80000,
