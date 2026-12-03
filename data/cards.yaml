@@ -394,7 +394,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/southwest/plus
-    last_verified: 2026-12-02
+    last_verified: 2026-12-03
     sources:
       - https://creditcards.chase.com/travel-credit-cards/southwest/plus
     annual_fee:
@@ -408,10 +408,10 @@ cards:
             unit: points
         min_spend: 1000
         spend_months: 3
-        note_en: "Limited-time offer, ends December 2, 2026."
-        note_ko: "기간 한정 오퍼, 2026-12-02 종료."
-        note_ja: "期間限定オファーで、2026年12月2日に終了します。"
-        note_es: "Oferta por tiempo limitado; termina el 2 de diciembre de 2026."
+        note_en: "Labeled a limited-time offer on the page."
+        note_ko: "페이지에 기간 한정 오퍼로 표시됨."
+        note_ja: "ページでは期間限定オファーと表示されています。"
+        note_es: "La página la presenta como oferta por tiempo limitado."
       usual:
         # 진호님 결정 2026-11-10 (오퍼 기록 2곳 이상 확인)
         parts:
@@ -419,7 +419,7 @@ cards:
             unit: points
     elevated:
       start: 2026-11-09
-      end: 2026-12-02
+      end: null
     earn:
       - category_en: Southwest Airlines purchases
         category_ko: Southwest Airlines 구매
