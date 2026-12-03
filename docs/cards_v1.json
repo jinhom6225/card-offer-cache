@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T20:51:08Z",
+  "generated_at": "2026-12-03T12:43:31Z",
   "data_updated_at": "2026-12-02T09:55:09Z",
   "cards": [
     {
@@ -597,10 +597,10 @@
       },
       "offer": {
         "id": "chase-southwest-rapid-rewards-plus@2026-11-09",
-        "status": "active",
+        "status": "ended",
         "start": "2026-11-09",
         "end": "2026-12-02",
-        "ended_auto": false
+        "ended_auto": true
       },
       "earn": [
         {
@@ -664,6 +664,16 @@
         {
           "date": "2026-11-09",
           "type": "elevated",
+          "current_parts": [
+            {
+              "value": 80000,
+              "unit": "points"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "type": "ended",
           "current_parts": [
             {
               "value": 80000,
