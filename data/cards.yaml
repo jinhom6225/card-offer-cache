@@ -1754,7 +1754,7 @@ cards:
     issuer: Capital One
     segment: personal
     official_url: https://www.capitalone.com/credit-cards/venture/
-    last_verified: 2026-12-02
+    last_verified: 2026-12-08
     sources:
       - https://www.capitalone.com/credit-cards/venture/
     annual_fee:
@@ -1766,23 +1766,14 @@ cards:
         parts:
           - value: 75000
             unit: miles
-          - value: 300
-            unit: credit
         min_spend: 4000
         spend_months: 3
-        note_en: "Labeled a limited-time offer on the page. The $300 is a one-time Capital One Travel credit for hotel and vacation rental bookings, usable for one year after the account opens."
-        note_ko: "페이지에 기간 한정 오퍼로 표시됨. $300은 Capital One Travel 호텔·휴가용 숙소 예약에 쓰는 1회 크레딧이며 계좌 개설 후 1년 안에 써야 함."
-        note_ja: "ページでは期間限定オファーと表示されています。$300はCapital One Travelでのホテル・バケーションレンタル予約に使える1回限りのクレジットで、口座開設から1年以内に使う必要があります。"
-        note_es: "La página la presenta como oferta por tiempo limitado. Los $300 son un crédito único de Capital One Travel para reservas de hoteles y alquileres vacacionales, válido durante un año desde la apertura de la cuenta."
       usual:
         # 진호님 승인 2026-11-10, sources: awardwallet.com 오퍼 기록·capitalone.com 기간 한정 표시. 크레딧 없는 75,000 / $4,000·3개월이 2022-05부터 기본 오퍼. $250·$300 여행 크레딧은 몇 달씩 붙었다 빠지는 프로모션(2024-07~09, 2025-02~05, 2026-01~04, 지금 $300은 2026-09-08부터). 역대 최고 100,000(지출 $20,000, 2020·2021).
         parts:
           - value: 75000
             unit: miles
-    elevated:
-      # 진호님 결정 2026-11-10 (추천대로): 75,000 + $300 크레딧 = 기간 한정, 평소 75,000. 종료일 미공개.
-      start: 2026-11-09
-      end: null
+    # 75,000 + $300 크레딧 기간 한정 오퍼(2026-11-09 시작)는 2026-12-07 무렵 끝남. 공식 페이지 2026-12-08 확인: 75,000만 표시. 다시 열리면 elevated를 새 start로 넣을 것.
     earn:
       - category_en: Hotels, vacation rentals and rental cars booked via Capital One Travel
         category_ko: Capital One Travel로 예약한 호텔·휴가용 숙소·렌터카
