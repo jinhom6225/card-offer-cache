@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T19:08:10Z",
-  "data_updated_at": "2026-12-03T19:07:19Z",
+  "generated_at": "2026-12-08T17:49:21Z",
+  "data_updated_at": "2026-12-08T17:45:56Z",
   "cards": [
     {
       "id": "chase-sapphire-preferred",
@@ -2613,7 +2613,7 @@
       "issuer": "Capital One",
       "segment": "personal",
       "official_url": "https://www.capitalone.com/credit-cards/venture/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-08",
       "annual_fee": {
         "amount": 95,
         "first_year_waived": false
@@ -2625,18 +2625,10 @@
             {
               "value": 75000,
               "unit": "miles"
-            },
-            {
-              "value": 300,
-              "unit": "credit"
             }
           ],
           "min_spend": 4000,
-          "spend_months": 3,
-          "note_en": "Labeled a limited-time offer on the page. The $300 is a one-time Capital One Travel credit for hotel and vacation rental bookings, usable for one year after the account opens.",
-          "note_ko": "페이지에 기간 한정 오퍼로 표시됨. $300은 Capital One Travel 호텔·휴가용 숙소 예약에 쓰는 1회 크레딧이며 계좌 개설 후 1년 안에 써야 함.",
-          "note_ja": "ページでは期間限定オファーと表示されています。$300はCapital One Travelでのホテル・バケーションレンタル予約に使える1回限りのクレジットで、口座開設から1年以内に使う必要があります。",
-          "note_es": "La página la presenta como oferta por tiempo limitado. Los $300 son un crédito único de Capital One Travel para reservas de hoteles y alquileres vacacionales, válido durante un año desde la apertura de la cuenta."
+          "spend_months": 3
         },
         "usual": {
           "parts": [
@@ -2647,13 +2639,7 @@
           ]
         }
       },
-      "offer": {
-        "id": "capital-one-venture@2026-11-09",
-        "status": "active",
-        "start": "2026-11-09",
-        "end": null,
-        "ended_auto": false
-      },
+      "offer": null,
       "earn": [
         {
           "category_en": "Hotels, vacation rentals and rental cars booked via Capital One Travel",
@@ -2724,6 +2710,16 @@
             {
               "value": 300,
               "unit": "credit"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "type": "ended",
+          "current_parts": [
+            {
+              "value": 75000,
+              "unit": "miles"
             }
           ]
         }
