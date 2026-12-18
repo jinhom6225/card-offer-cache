@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T17:49:21Z",
-  "data_updated_at": "2026-12-08T17:45:56Z",
+  "generated_at": "2026-12-18T21:33:05Z",
+  "data_updated_at": "2026-12-18T21:31:50Z",
   "cards": [
     {
       "id": "chase-sapphire-preferred",
@@ -953,7 +953,7 @@
       "issuer": "Chase",
       "segment": "personal",
       "official_url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-18",
       "annual_fee": {
         "amount": 95,
         "first_year_waived": false
@@ -963,16 +963,16 @@
         "current": {
           "parts": [
             {
-              "value": 4,
-              "unit": "free_night"
+              "value": 30000,
+              "unit": "points"
             }
           ],
-          "min_spend": 5000,
+          "min_spend": 3000,
           "spend_months": 3,
-          "note_en": "Free nights at Category 1-4 Hyatt hotels. Labeled a limited-time offer on the page.",
-          "note_ko": "Hyatt 1~4등급 호텔 무료 숙박. 페이지에 기간 한정 오퍼로 표시됨.",
-          "note_ja": "カテゴリー1〜4のHyattホテルでの無料宿泊です。ページでは期間限定オファーと表示されています。",
-          "note_es": "Noches gratis en hoteles Hyatt de categoría 1 a 4. La página la presenta como oferta por tiempo limitado."
+          "note_en": "Plus up to 30,000 more: 2 extra points per $1 on up to $15,000 of purchases that normally earn 1 point, in the first 6 months.",
+          "note_ko": "첫 6개월 동안 원래 1배 적립되는 구매 최대 $15,000에 1달러당 2포인트 추가(최대 30,000포인트 더).",
+          "note_ja": "最初の6か月間、通常1ポイントの購入（最大$15,000）に$1あたり2ポイントが追加されます（最大30,000ポイント追加）。",
+          "note_es": "Hasta 30,000 puntos más: 2 puntos extra por cada $1 en hasta $15,000 de compras que normalmente acumulan 1 punto, durante los primeros 6 meses."
         },
         "usual": {
           "parts": [
@@ -987,13 +987,7 @@
           "note_es": "Hasta 30,000 puntos más: 2 puntos extra por cada $1 en hasta $15,000 de compras que normalmente acumulan 1 punto, durante los primeros 6 meses."
         }
       },
-      "offer": {
-        "id": "chase-world-of-hyatt@2026-11-09",
-        "status": "active",
-        "start": "2026-11-09",
-        "end": null,
-        "ended_auto": false
-      },
+      "offer": null,
       "earn": [
         {
           "category_en": "Hyatt hotels (more with member base points)",
@@ -1054,6 +1048,16 @@
             {
               "value": 4,
               "unit": "free_night"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "type": "ended",
+          "current_parts": [
+            {
+              "value": 30000,
+              "unit": "points"
             }
           ]
         }
