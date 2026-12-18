@@ -606,7 +606,7 @@ cards:
     issuer: Chase
     segment: personal
     official_url: https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card
-    last_verified: 2026-12-02
+    last_verified: 2026-12-18
     sources:
       - https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card
     annual_fee:
@@ -616,14 +616,14 @@ cards:
     bonus:
       current:
         parts:
-          - value: 4
-            unit: free_night
-        min_spend: 5000
+          - value: 30000
+            unit: points
+        min_spend: 3000
         spend_months: 3
-        note_en: "Free nights at Category 1-4 Hyatt hotels. Labeled a limited-time offer on the page."
-        note_ko: "Hyatt 1~4등급 호텔 무료 숙박. 페이지에 기간 한정 오퍼로 표시됨."
-        note_ja: "カテゴリー1〜4のHyattホテルでの無料宿泊です。ページでは期間限定オファーと表示されています。"
-        note_es: "Noches gratis en hoteles Hyatt de categoría 1 a 4. La página la presenta como oferta por tiempo limitado."
+        note_en: "Plus up to 30,000 more: 2 extra points per $1 on up to $15,000 of purchases that normally earn 1 point, in the first 6 months."
+        note_ko: "첫 6개월 동안 원래 1배 적립되는 구매 최대 $15,000에 1달러당 2포인트 추가(최대 30,000포인트 더)."
+        note_ja: "最初の6か月間、通常1ポイントの購入（最大$15,000）に$1あたり2ポイントが追加されます（最大30,000ポイント追加）。"
+        note_es: "Hasta 30,000 puntos más: 2 puntos extra por cada $1 en hasta $15,000 de compras que normalmente acumulan 1 punto, durante los primeros 6 meses."
       usual:
         # 진호님 결정 2026-11-10 (오퍼 기록 2곳 이상 확인). 종료일은 카드사 페이지에 없어 비워 둠.
         parts:
@@ -633,9 +633,7 @@ cards:
         note_ko: "첫 6개월 동안 원래 1배 적립되는 구매 최대 $15,000에 1달러당 2포인트 추가(최대 30,000포인트 더)."
         note_ja: "最初の6か月間、通常1ポイントの購入（最大$15,000）に$1あたり2ポイントが追加されます（最大30,000ポイント追加）。"
         note_es: "Hasta 30,000 puntos más: 2 puntos extra por cada $1 en hasta $15,000 de compras que normalmente acumulan 1 punto, durante los primeros 6 meses."
-    elevated:
-      start: 2026-11-09
-      end: null
+    # 무료 숙박 4박($5,000·3개월) 기간 한정 오퍼(2026-11-09 시작)는 2026-12-02~12-17 사이에 끝남. 공식 페이지 2026-12-18 확인: 30,000 + 최대 30,000 추가($3,000·3개월)만 표시. 다시 열리면 elevated를 새 start로 넣을 것.
     earn:
       - category_en: Hyatt hotels (more with member base points)
         category_ko: Hyatt 호텔(회원 기본 적립이 더해짐)
